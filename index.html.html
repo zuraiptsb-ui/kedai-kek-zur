@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suri Dapur — Kek & Kuih Buatan Rumah Alor Setar</title>
+    <!-- Muat turun Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fon Google: Inter & Playfair Display (mengikut Reka Bentuk A) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serifA: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-[#FFF7F3] text-[#3A2218] font-sans antialiased selection:bg-[#FFD6E2] selection:text-[#3A2218]">
+
+    <!-- ========================================== -->
+    <!-- NAVIGASI ATAS (STICKY HEADER)              -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-40 bg-[#FFF7F3]/95 backdrop-blur-sm border-b border-[#F2E2DC]">
+        <div class="max-w-3xl mx-auto px-5 py-3.5 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <span class="font-serifA font-bold text-xl text-[#3A2218]">Suri Dapur</span>
+                <span class="hidden sm:inline-block text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#FAD4DF] text-[#3A2218]">
+                    Alor Setar
+                </span>
+            </a>
+            <nav class="flex items-center gap-4 text-xs sm:text-sm font-medium text-[#5C3A2E]">
+                <a href="#menu" class="hover:text-[#1E9E89] transition-colors">Menu</a>
+                <a href="#cara-tempah" class="hover:text-[#1E9E89] transition-colors">Cara Tempah</a>
+                <a href="#penghantaran" class="hover:text-[#1E9E89] transition-colors">Penghantaran</a>
+                <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tanya%20pasal%20tempahan%20kek%2Fkuih." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="px-3.5 py-1.5 rounded-full bg-[#3A2218] text-[#FFF7F3] text-xs font-semibold hover:bg-[#5A3728] transition-colors">
+                    Tempah
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-5 pb-16">
+
+        <!-- ========================================== -->
+        <!-- HERO SECTION (MERAH JAMBU LEMBUT)          -->
+        <!-- ========================================== -->
+        <section class="mt-6 bg-[#FFD6E2] rounded-[2rem] p-6 sm:p-10 text-center border border-[#F8C2D2] shadow-sm">
+            <!-- Ilustrasi SVG Kek Buatan Rumah -->
+            <div class="w-20 h-20 sm:w-24 sm:h-24 mx-auto mb-5 rounded-full bg-white/85 flex items-center justify-center shadow-sm">
+                <svg class="w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 64 64" fill="none">
+                    <rect x="14" y="34" width="36" height="16" rx="4" fill="#5A3728"/>
+                    <path d="M14 38C14 35.7909 15.7909 34 18 34H46C48.2091 34 50 35.7909 50 38V41C47 41 47 43 44 43C41 43 41 41 38 41C35 41 35 43 32 43C29 43 29 41 26 41C23 41 23 43 20 43C17 43 17 41 14 41V38Z" fill="#FFF7F3"/>
+                    <rect x="20" y="24" width="24" height="10" rx="3" fill="#F48FB1"/>
+                    <circle cx="32" cy="19" r="4" fill="#D81B60"/>
+                </svg>
+            </div>
+
+            <span class="inline-block sm:hidden text-[11px] font-semibold px-3 py-1 rounded-full bg-white/70 text-[#3A2218] mb-3">
+                Buatan Rumah • Alor Setar
+            </span>
+
+            <h1 class="font-serifA text-3xl sm:text-5xl font-bold leading-tight text-[#3A2218]">
+                Manisan Segar<br>Sekitar Taman
+            </h1>
+            <p class="text-sm sm:text-base text-[#5C3A2E] mt-3 max-w-md mx-auto leading-relaxed">
+                Kek lembut & kuih tradisional buatan tangan setiap pagi untuk keluarga, kenduri dan majlis kecil anda.
+            </p>
+
+            <!-- Butang Utama WhatsApp -->
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tempah%20kek%2Fkuih." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto py-3.5 px-7 rounded-xl bg-[#1E9E89] hover:bg-[#178270] text-white text-sm sm:text-base font-semibold shadow-md transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+                    Tempah melalui WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- MENU & HARGA (SENARAI GARIS KEMAS)         -->
+        <!-- ========================================== -->
+        <section id="menu" class="pt-12 scroll-mt-16">
+            <div class="flex items-end justify-between mb-6">
+                <div>
+                    <h2 class="font-serifA text-2xl sm:text-3xl font-bold text-[#3A2218]">Menu & Harga</h2>
+                    <p class="text-xs sm:text-sm text-[#7A5446] mt-1">Tekan mana-mana menu untuk terus tempah melalui WhatsApp.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-5 sm:p-7 border border-[#F0E1DC] shadow-sm space-y-4">
+                
+                <!-- Item Menu 1 -->
+                <div class="flex justify-between items-center border-b border-dashed border-[#E4D0C8] pb-4 gap-4">
+                    <div>
+                        <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Kek Span Vanila Strawberi</h3>
+                        <p class="text-xs sm:text-sm text-[#7A5446] mt-0.5">Saiz 7 inci • Gebu, kurang manis & krim segar</p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="block text-base sm:text-lg font-bold text-[#1E9E89]">RM45</span>
+                        <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tempah%20Kek%20Span%20Vanila%20Strawberi%20(RM45)." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-[11px] font-semibold text-[#5C3A2E] underline hover:text-[#1E9E89]">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item Menu 2 -->
+                <div class="flex justify-between items-center border-b border-dashed border-[#E4D0C8] pb-4 gap-4">
+                    <div>
+                        <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Kek Coklat Klasik</h3>
+                        <p class="text-xs sm:text-sm text-[#7A5446] mt-0.5">1 kg • Lembap dengan topping ganache pekat</p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="block text-base sm:text-lg font-bold text-[#1E9E89]">RM58</span>
+                        <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tempah%20Kek%20Coklat%20Klasik%20(RM58)." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-[11px] font-semibold text-[#5C3A2E] underline hover:text-[#1E9E89]">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item Menu 3 -->
+                <div class="flex justify-between items-center border-b border-dashed border-[#E4D0C8] pb-4 gap-4">
+                    <div>
+                        <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Kuih Talam Pandan</h3>
+                        <p class="text-xs sm:text-sm text-[#7A5446] mt-0.5">18 potong • Lemak santan asli & bau pandan segar</p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="block text-base sm:text-lg font-bold text-[#1E9E89]">RM22</span>
+                        <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tempah%20Kuih%20Talam%20Pandan%20(RM22)." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-[11px] font-semibold text-[#5C3A2E] underline hover:text-[#1E9E89]">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item Menu 4 -->
+                <div class="flex justify-between items-center pb-1 gap-4">
+                    <div>
+                        <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Pau Sambal & Donut</h3>
+                        <p class="text-xs sm:text-sm text-[#7A5446] mt-0.5">10 biji campur • Lembut sampai malam</p>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="block text-base sm:text-lg font-bold text-[#1E9E89]">RM15</span>
+                        <a href="https://wa.me/60123456789?text=Hai%20Suri%20Dapur%2C%20saya%20nak%20tempah%20Pau%20Sambal%20%26%20Donut%20(RM15)." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-[11px] font-semibold text-[#5C3A2E] underline hover:text-[#1E9E89]">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <p class="text-xs text-[#8C6658] mt-3 text-center">
+                *Sila buat tempahan sekurang-kurangnya 2 hari lebih awal untuk memastikan slot masih tersedia.
+            </p>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- CARA TEMPAH (3 LANGKAH)                    -->
+        <!-- ========================================== -->
+        <section id="cara-tempah" class="pt-12 scroll-mt-16">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#F0E1DC] shadow-sm">
+                <h2 class="font-serifA text-2xl sm:text-3xl font-bold text-[#3A2218] mb-5">
+                    Cara tempah
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex items-start sm:items-center gap-4">
+                        <span class="w-8 h-8 rounded-full bg-[#3A2218] text-white text-sm font-bold flex items-center justify-center shrink-0">1</span>
+                        <div>
+                            <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Pilih kek atau kuih</h3>
+                            <p class="text-xs sm:text-sm text-[#5C3A2E]">Tentukan jenis manisan, kuantiti dan tarikh yang diperlukan.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start sm:items-center gap-4">
+                        <span class="w-8 h-8 rounded-full bg-[#3A2218] text-white text-sm font-bold flex items-center justify-center shrink-0">2</span>
+                        <div>
+                            <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Hantar mesej WhatsApp</h3>
+                            <p class="text-xs sm:text-sm text-[#5C3A2E]">Hubungi kami untuk sahkan slot serta buat bayaran deposit 50%.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start sm:items-center gap-4">
+                        <span class="w-8 h-8 rounded-full bg-[#3A2218] text-white text-sm font-bold flex items-center justify-center shrink-0">3</span>
+                        <div>
+                            <h3 class="text-sm sm:text-base font-bold text-[#3A2218]">Ambil sendiri atau tunggu penghantaran</h3>
+                            <p class="text-xs sm:text-sm text-[#5C3A2E]">Sedia diambil di rumah kami atau dihantar terus ke pintu rumah anda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- KAWASAN PENGHANTARAN                       -->
+        <!-- ========================================== -->
+        <section id="penghantaran" class="pt-12 scroll-mt-16">
+            <div class="bg-[#FFEAF0] border border-[#F8CFD9] rounded-3xl p-6 sm:p-8 text-center">
+                <p class="text-xs font-bold uppercase tracking-wider text-[#8C6658] mb-2">Kawasan Penghantaran</p>
+                <h2 class="font-serifA text-xl sm:text-2xl font-bold text-[#3A2218] mb-3">
+                    Penghantaran Sekitar Alor Setar
+                </h2>
+                <div class="flex flex-wrap justify-center gap-2 mt-4">
+                    <span class="px-4 py-1.5 rounded-full bg-white text-xs sm:text-sm font-semibold text-[#4E3126] shadow-sm">Taman Seri Abadi</span>
+                    <span class="px-4 py-1.5 rounded-full bg-white text-xs sm:text-sm font-semibold text-[#4E3126] shadow-sm">Mergong Jaya</span>
+                    <span class="px-4 py-1.5 rounded-full bg-white text-xs sm:text-sm font-semibold text-[#4E3126] shadow-sm">Taman Malaysia</span>
+                    <span class="px-4 py-1.5 rounded-full bg-white text-xs sm:text-sm font-semibold text-[#4E3126] shadow-sm">Bandar Alor Setar</span>
+                </div>
+                <p class="text-xs text-[#5C3A2E] mt-4">
+                    Caj penghantaran bergantung pada jarak (RM3 – RM8). Pengambilan sendiri adalah percuma.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- PENGAKHIR (FOOTER)                         -->
+    <!-- ========================================== -->
+    <footer class="bg-[#3A2218] text-[#FFF7F3] py-6 px-5 text-center">
+        <p class="font-serifA text-base font-bold">Suri Dapur</p>
+        <p class="text-xs text-[#E8CFC6] mt-1">Kek & Kuih Buatan Rumah • Alor Setar, Kedah</p>
+        <p class="text-[11px] text-[#B8998E] mt-3">Sila tukar nombor WhatsApp di dalam kod (`60123456789`) kepada nombor sebenar anda.</p>
+    </footer>
+
+</body>
+</html>
